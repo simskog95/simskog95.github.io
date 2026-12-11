@@ -566,6 +566,8 @@
     text-align: center;
   }
 
+  .foot a { color: var(--accent); }
+
   .sr-only {
     position: absolute;
     width: 1px;
@@ -1078,7 +1080,11 @@
     const foot = document.getElementById("foot");
     foot.textContent =
       `${QUESTIONS.length} frågor · uppdaterad ${DATA.meta.updated} · ` +
-      "studiematerial, inte officiella provfrågor";
+      "studiematerial, inte officiella provfrågor · ";
+    const home = document.createElement("a");
+    home.href = "../";
+    home.textContent = "Till startsidan";
+    foot.appendChild(home);
   }
 
   /* ------------------------------------------------------------------ *

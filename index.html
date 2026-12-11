@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SwamTech AB | Webbhotell och e-post för företag</title>
+    <title>simskog95 | Projekt</title>
     <meta
       name="description"
-      content="Webbhotell och e-post på egen domän för företag. Enkel hemsida med e-post och egen domän för 2 500 kr/år."
+      content="Små webbverktyg: öva inför kunskapsprovet om alkohollagstiftningen och se nedsatta priser hos Systembolaget."
     >
-    <meta property="og:title" content="SwamTech AB | Webbhotell och e-post för företag">
+    <meta property="og:title" content="simskog95 | Projekt">
     <meta
       property="og:description"
-      content="Webbhotell och e-post på egen domän för företag. Enkel hemsida med e-post och egen domän för 2 500 kr/år."
+      content="Små webbverktyg: öva inför kunskapsprovet om alkohollagstiftningen och se nedsatta priser hos Systembolaget."
     >
     <meta property="og:type" content="website">
     <style>
@@ -32,10 +32,6 @@
         box-sizing: border-box;
       }
 
-      html {
-        scroll-behavior: smooth;
-      }
-
       body {
         min-height: 100vh;
         margin: 0;
@@ -53,7 +49,6 @@
       }
 
       a:focus-visible,
-      button:focus-visible,
       summary:focus-visible {
         outline: 3px solid var(--accent-soft);
         outline-offset: 3px;
@@ -94,31 +89,15 @@
       }
 
       .brand {
-        display: inline-flex;
-        align-items: center;
-        padding: 8px 12px;
-        border-radius: 8px;
-        background: rgba(248, 250, 252, 0.96);
-        line-height: 0;
-      }
-
-      .brand img {
-        width: 170px;
-        height: auto;
-      }
-
-      .site-nav a {
-        display: inline-flex;
-        align-items: center;
-        min-height: 44px;
-        padding: 0 8px;
-        color: var(--muted);
-        font-weight: 600;
+        color: var(--text);
+        font-size: 1.2rem;
+        font-weight: 800;
+        letter-spacing: -0.01em;
         text-decoration: none;
       }
 
-      .site-nav a:hover {
-        color: var(--text);
+      .brand span {
+        color: var(--accent-soft);
       }
 
       .hero {
@@ -152,48 +131,11 @@
       }
 
       .hero p {
-        margin: 0 0 32px;
+        margin: 0;
         max-width: 56ch;
         color: var(--muted);
         font-size: clamp(1rem, 2.5vw, 1.18rem);
         line-height: 1.65;
-      }
-
-      .cta-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-      }
-
-      .button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 48px;
-        padding: 0 24px;
-        border: 1px solid transparent;
-        border-radius: 8px;
-        background: var(--accent-strong);
-        color: #fff;
-        font: inherit;
-        font-weight: 700;
-        text-decoration: none;
-        transition: background-color 150ms ease, border-color 150ms ease;
-      }
-
-      .button:hover {
-        background: #075985;
-      }
-
-      .button--secondary {
-        border-color: var(--panel-border);
-        background: transparent;
-        color: var(--text);
-      }
-
-      .button--secondary:hover {
-        border-color: var(--accent-soft);
-        background: rgba(255, 255, 255, 0.06);
       }
 
       .cards {
@@ -206,20 +148,6 @@
       @media (min-width: 720px) {
         .cards {
           grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .card:last-child {
-          grid-column: 1 / -1;
-        }
-      }
-
-      @media (min-width: 1040px) {
-        .cards {
-          grid-template-columns: repeat(3, minmax(0, 1fr));
-        }
-
-        .card:last-child {
-          grid-column: auto;
         }
       }
 
@@ -245,14 +173,6 @@
         line-height: 1.6;
       }
 
-      .card h3 {
-        margin: 4px 0 8px;
-        font-size: 0.95rem;
-        color: var(--accent-soft);
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-      }
-
       .card ul {
         margin: 0 0 20px;
         padding-left: 20px;
@@ -264,152 +184,28 @@
         margin-top: 4px;
       }
 
-      .card--price {
-        border-color: rgba(2, 132, 199, 0.6);
-        background:
-          linear-gradient(180deg, rgba(2, 132, 199, 0.12), rgba(255, 255, 255, 0.04));
-      }
-
-      .badge {
-        align-self: flex-start;
-        margin-bottom: 14px;
-        padding: 4px 10px;
-        border-radius: 999px;
-        background: rgba(125, 211, 252, 0.14);
-        color: var(--accent-soft);
-        font-size: 0.78rem;
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 24px;
+        border: 1px solid transparent;
+        border-radius: 8px;
+        background: var(--accent-strong);
+        color: #fff;
+        font: inherit;
         font-weight: 700;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
+        text-decoration: none;
+        transition: background-color 150ms ease, border-color 150ms ease;
       }
 
-      .price {
-        margin: 8px 0 4px;
-        font-size: clamp(2.4rem, 6vw, 3.2rem);
-        font-weight: 800;
-        line-height: 1;
-        letter-spacing: -0.03em;
-      }
-
-      .price span {
-        font-size: 1rem;
-        font-weight: 600;
-        color: var(--muted);
-        letter-spacing: 0;
-      }
-
-      .price-note {
-        margin: 0 0 24px;
-        color: var(--muted);
-        font-size: 0.92rem;
+      .button:hover {
+        background: #075985;
       }
 
       .card .button {
         margin-top: auto;
-      }
-
-      .faq {
-        padding: 8px 0 72px;
-      }
-
-      .faq h2 {
-        margin: 0 0 20px;
-        font-size: clamp(1.6rem, 4vw, 2rem);
-        letter-spacing: -0.02em;
-      }
-
-      .faq-list {
-        display: grid;
-        gap: 12px;
-      }
-
-      .faq details {
-        border: 1px solid var(--panel-border);
-        border-radius: var(--radius);
-        background: var(--panel);
-      }
-
-      .faq details[open] {
-        border-color: rgba(125, 211, 252, 0.35);
-      }
-
-      .faq summary {
-        position: relative;
-        padding: 18px 52px 18px 22px;
-        font-weight: 600;
-        line-height: 1.4;
-        cursor: pointer;
-        list-style: none;
-      }
-
-      .faq summary::-webkit-details-marker {
-        display: none;
-      }
-
-      .faq summary::after {
-        content: "+";
-        position: absolute;
-        top: 50%;
-        right: 22px;
-        transform: translateY(-50%);
-        color: var(--accent-soft);
-        font-size: 1.4rem;
-        line-height: 1;
-      }
-
-      .faq details[open] summary::after {
-        content: "−";
-      }
-
-      .faq summary:hover {
-        color: var(--accent-soft);
-      }
-
-      .faq details p {
-        margin: 0;
-        padding: 0 22px 20px;
-        color: var(--muted);
-        line-height: 1.6;
-      }
-
-      @media (min-width: 720px) {
-        .faq-list {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-          align-items: start;
-        }
-      }
-
-      .contact-list {
-        margin: 0 0 24px;
-        padding: 0;
-        list-style: none;
-      }
-
-      .contact-list > div {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 4px 12px;
-        padding: 10px 0;
-        border-bottom: 1px solid rgba(148, 163, 184, 0.12);
-      }
-
-      .contact-list > div:last-child {
-        border-bottom: 0;
-      }
-
-      .contact-list dt {
-        min-width: 96px;
-        color: var(--muted);
-        font-size: 0.9rem;
-      }
-
-      .contact-list dd {
-        margin: 0;
-        overflow-wrap: anywhere;
-      }
-
-      .contact-list a {
-        color: var(--text);
       }
 
       .site-footer {
@@ -422,14 +218,6 @@
         border-top: 1px solid var(--panel-border);
         color: var(--muted);
         font-size: 0.9rem;
-      }
-
-      .site-footer img {
-        width: 130px;
-        height: auto;
-        padding: 6px 8px;
-        border-radius: 6px;
-        background: rgba(248, 250, 252, 0.96);
       }
 
       .site-footer p {
@@ -453,10 +241,6 @@
           padding: 16px 0;
         }
 
-        .brand img {
-          width: 140px;
-        }
-
         .hero {
           padding: 32px 0 40px;
         }
@@ -471,10 +255,6 @@
       }
 
       @media (prefers-reduced-motion: reduce) {
-        html {
-          scroll-behavior: auto;
-        }
-
         * {
           transition: none !important;
         }
@@ -485,139 +265,52 @@
     <a class="skip-link" href="#innehall">Hoppa till innehåll</a>
 
     <header class="site-header">
-      <a class="brand" href="#innehall" aria-label="SwamTech – till toppen av sidan">
-        <img src="swamtech.svg" alt="SwamTech">
-      </a>
-      <nav class="site-nav" aria-label="Huvudmeny">
-        <a href="#kontakt">Kontakt</a>
-      </nav>
+      <a class="brand" href="#innehall">simskog<span>95</span></a>
     </header>
 
     <main id="innehall">
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Webbhotell för företag</p>
-        <h1 id="hero-title">Hemsida, e-post och domän <span>på ett ställe</span></h1>
+        <p class="eyebrow">Projekt</p>
+        <h1 id="hero-title">Små verktyg, <span>byggda på fritiden</span></h1>
         <p>
-          SwamTech hjälper företag att komma ut på nätet utan krångel. Vi ordnar
-          webbhotell, e-post på din egen domän och en enkel hemsida som gör jobbet.
+          Här samlas mina webbprojekt. Allt körs direkt i webbläsaren utan
+          inloggning eller server.
         </p>
-        <div class="cta-row">
-          <a class="button" href="#pris">Se pris</a>
-          <a class="button button--secondary" href="#kontakt">Kontakta oss</a>
-        </div>
       </section>
 
-      <section class="cards" aria-label="Tjänster, pris och kontakt">
-        <article class="card" aria-labelledby="info-title">
-          <h2 id="info-title">Webbhotell &amp; e-post</h2>
+      <section class="cards" aria-label="Projekt">
+        <article class="card" aria-labelledby="alkoflash-title">
+          <h2 id="alkoflash-title">Alkoflash</h2>
           <p>
-            En stabil grund för företagets närvaro online. Allt samlat hos en
-            leverantör, med support via e-post.
+            Flashkort och quiz för dig som ska skriva kunskapsprovet om
+            alkohollagstiftningen för serveringstillstånd.
           </p>
-          <h3>Webbhotell</h3>
           <ul>
-            <li>Plats för företagets hemsida</li>
-            <li>Egen domän ingår</li>
-            <li>Drift och support via e-post</li>
+            <li>Öva per delområde eller blanda alla frågor</li>
+            <li>Flashkortsläge och quizläge</li>
+            <li>Lagar och förklaringar till varje fråga</li>
           </ul>
-          <h3>E-post</h3>
-          <ul>
-            <li>E-postadresser på din egen domän</li>
-            <li>Till exempel fornamn@dittforetag.se</li>
-            <li>Hanteras tillsammans med webbhotellet</li>
-          </ul>
+          <a class="button" href="./alkotest/">Öppna Alkoflash</a>
         </article>
 
-        <article class="card card--price" id="pris" aria-labelledby="price-title">
-          <p class="badge">Fast pris</p>
-          <h2 id="price-title">Pris</h2>
-          <p class="price">2 500 kr <span>/år</span></p>
-          <p class="price-note">Årsavgift för företag, exkl. moms.</p>
+        <article class="card" aria-labelledby="prisfynd-title">
+          <h2 id="prisfynd-title">Prisfynd</h2>
           <p>
-            Enkel hemsida med e-post och egen domän för bara 2 500 kr/år exkl. moms.
+            Se aktuella prisnedgångar hos Systembolaget, med filter för kategori,
+            pris och sortiment.
           </p>
-          <h3>Det här ingår</h3>
           <ul>
-            <li>Enkel hemsida</li>
-            <li>E-post på egen domän</li>
-            <li>Egen domän ingår</li>
-            <li>1 timme support per år</li>
+            <li>Sök på namn, producent och land</li>
+            <li>Filtrera efter kategori och maxpris</li>
+            <li>Sortera på rabatt i kronor eller procent</li>
           </ul>
-          <!-- TODO: replace dummy contact details -->
-          <a
-            class="button"
-            href="mailto:info@swamtech.se?subject=Offertf%C3%B6rfr%C3%A5gan%20webbhotell"
-          >Begär offert</a>
+          <a class="button" href="./systemet/">Öppna Prisfynd</a>
         </article>
-
-        <article class="card" id="kontakt" aria-labelledby="contact-title">
-          <h2 id="contact-title">Kontakt</h2>
-          <p>Berätta vad företaget behöver så återkommer vi med ett förslag.</p>
-          <!-- TODO: replace dummy contact details -->
-          <dl class="contact-list">
-            <div>
-              <dt>Företag</dt>
-              <dd>SwamTech AB</dd>
-            </div>
-            <div>
-              <dt>Org.nr</dt>
-              <dd>559000-0000</dd>
-            </div>
-            <div>
-              <dt>E-post</dt>
-              <dd><a href="mailto:info@swamtech.se">info@swamtech.se</a></dd>
-            </div>
-            <div>
-              <dt>Telefon</dt>
-              <dd><a href="tel:+46700000000">+46 70 000 00 00</a></dd>
-            </div>
-            <div>
-              <dt>Adress</dt>
-              <dd>Exempelgatan 1, 111 22 Stockholm</dd>
-            </div>
-          </dl>
-          <a class="button button--secondary" href="mailto:info@swamtech.se">Skicka e-post</a>
-        </article>
-      </section>
-
-      <section class="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Vanliga frågor</h2>
-        <div class="faq-list">
-          <details>
-            <summary>Ingår domänen i priset?</summary>
-            <p>
-              Ja. En egen domän ingår i årsavgiften tillsammans med webbhotell
-              och e-post.
-            </p>
-          </details>
-          <details>
-            <summary>Vad ingår i supporttimmen?</summary>
-            <p>
-              En timme per år för till exempel mindre ändringar eller hjälp att
-              logga in på e-posten på en ny enhet. Supporten sker vardagar via
-              e-post eller telefon. Arbete utöver timmen offereras separat.
-            </p>
-          </details>
-          <details>
-            <summary>Vad menas med en enkel hemsida?</summary>
-            <p>
-              En mindre informationssajt för företaget. Större eller mer
-              komplexa sajter offereras efter behov.
-            </p>
-          </details>
-          <details>
-            <summary>Vad kostar det?</summary>
-            <p>
-              2 500 kr/år exkl. moms för företag. Avgiften faktureras årligen.
-            </p>
-          </details>
-        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <img src="swamtech.svg" alt="SwamTech">
-      <p>© 2026 SwamTech AB · Org.nr 559000-0000</p>
+      <p>© 2026 simskog95</p>
     </footer>
   </body>
 </html>
